@@ -25,3 +25,5 @@
 * Follow instructions [here](https://github.com/cc-woodroffehs/cc-woodroffehs.github.io/wiki/Installation-and-Contribution-(Getting-Started)#the-repo)
 * But instead of using ```jekyll serve``` use ```jekyll serve --host=0.0.0.0```
 * Now go to your browser and visit [localhost:4000](http://localhost:4000)
+
+![Snip 5](http://i.imgur.com/9p4PJPO.png)
