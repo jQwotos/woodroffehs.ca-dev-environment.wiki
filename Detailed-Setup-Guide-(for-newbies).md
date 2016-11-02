@@ -1,3 +1,4 @@
+## Windows
 * Download and install VirtualBox [here](http://download.virtualbox.org/virtualbox/5.1.8/VirtualBox-5.1.8-111374-Win.exe).
 * Download and install git [here](https://git-scm.com/download/win)
 * When you arrive to this screen, make sure that you select use git from git bash only. Then continue like normal.
